@@ -1,0 +1,22 @@
+
+
+=== Clustering stats for training data ===
+
+Clustered Instances
+
+0      121 ( 42%)
+1      165 ( 58%)
+
+
+Class attribute: Class
+Classes to Clusters:
+
+   0   1  <-- assigned to cluster
+  66 135 | no-recurrence-events
+  55  30 | recurrence-events
+
+Cluster 0 <-- recurrence-events
+Cluster 1 <-- no-recurrence-events
+
+Incorrectly clustered instances :	96.0	 33.5664 %
+

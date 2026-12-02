@@ -1,0 +1,33 @@
+
+
+=== Clustering stats for training data ===
+
+
+FarthestFirst
+==============
+
+Cluster centroids:
+
+Cluster 0
+	 70-79 ge40 20-24 0-2 no 3 left left_up no
+Cluster 1
+	 40-49 premeno 35-39 9-11 yes 2 right right_up yes
+
+Clustered Instances
+
+0      229 ( 80%)
+1       57 ( 20%)
+
+
+Class attribute: Class
+Classes to Clusters:
+
+   0   1  <-- assigned to cluster
+ 167  34 | no-recurrence-events
+  62  23 | recurrence-events
+
+Cluster 0 <-- no-recurrence-events
+Cluster 1 <-- recurrence-events
+
+Incorrectly clustered instances :	96.0	 33.5664 %
+

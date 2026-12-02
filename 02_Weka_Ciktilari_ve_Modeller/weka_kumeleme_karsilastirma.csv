@@ -1,0 +1,5 @@
+﻿Algoritma,Kume0_Sayi,Kume1_Sayi,Sinif_Eslesme_Yuzde,Hata_Yuzde,Ek_Metrik
+SimpleKMeans,226,60,70.98,29.021,SSE=1117.0
+EM,154,132,50.7,49.3007,LogLik=-9.08255
+HierarchicalClusterer,121,165,66.43,33.5664,-
+FarthestFirst,229,57,66.43,33.5664,-

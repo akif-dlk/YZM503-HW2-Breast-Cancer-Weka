@@ -1,0 +1,8 @@
+﻿Model,Dogruluk_Yuzde,RMSE,ROC_AUC
+NaiveBayes,73.08,0.4548,0.703
+"IBk (k-NN, k=5)",73.43,0.4394,0.661
+RandomForest,70.98,0.456,0.648
+MultilayerPerceptron (MLP),67.83,0.532,0.633
+Logistic (Lojistik Reg.),69.93,0.4666,0.632
+SMO (SVM),68.18,0.5641,0.577
+J48 (Karar Ağacı),74.13,0.4492,0.556

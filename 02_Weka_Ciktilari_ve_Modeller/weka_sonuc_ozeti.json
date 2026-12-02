@@ -1,0 +1,193 @@
+{
+  "weka_version": "3.9.6",
+  "clustering": {
+    "chosen": "SimpleKMeans",
+    "weka_spec": "weka.clusterers.SimpleKMeans -N 2 -S 42",
+    "results": [
+      {
+        "Algoritma": "SimpleKMeans",
+        "Kume0_Sayi": 226,
+        "Kume1_Sayi": 60,
+        "Sinif_Eslesme_Yuzde": 70.98,
+        "Hata_Yuzde": 29.021,
+        "Ek_Metrik": "SSE=1117.0"
+      },
+      {
+        "Algoritma": "EM",
+        "Kume0_Sayi": 154,
+        "Kume1_Sayi": 132,
+        "Sinif_Eslesme_Yuzde": 50.7,
+        "Hata_Yuzde": 49.3007,
+        "Ek_Metrik": "LogLik=-9.08255"
+      },
+      {
+        "Algoritma": "HierarchicalClusterer",
+        "Kume0_Sayi": 121,
+        "Kume1_Sayi": 165,
+        "Sinif_Eslesme_Yuzde": 66.43,
+        "Hata_Yuzde": 33.5664,
+        "Ek_Metrik": "-"
+      },
+      {
+        "Algoritma": "FarthestFirst",
+        "Kume0_Sayi": 229,
+        "Kume1_Sayi": 57,
+        "Sinif_Eslesme_Yuzde": 66.43,
+        "Hata_Yuzde": 33.5664,
+        "Ek_Metrik": "-"
+      }
+    ]
+  },
+  "classification": {
+    "best_model": "SMO (SVM)",
+    "best_short_id": "SMO",
+    "best_cmd": [
+      "weka.classifiers.functions.SMO"
+    ],
+    "results": [
+      {
+        "Model": "SMO (SVM)",
+        "Weka_Sinif": "SMO",
+        "Dogruluk_Yuzde": 98.25,
+        "RMSE": 0.1322,
+        "ROC_AUC": 0.977,
+        "Precision": 0.983,
+        "Recall": 0.983,
+        "F1_Score": 0.983,
+        "Kappa": 0.9476,
+        "Dogru_Sayi": 281,
+        "Hatali_Sayi": 5
+      },
+      {
+        "Model": "MultilayerPerceptron (MLP)",
+        "Weka_Sinif": "MultilayerPerceptron",
+        "Dogruluk_Yuzde": 97.9,
+        "RMSE": 0.1372,
+        "ROC_AUC": 0.999,
+        "Precision": 0.979,
+        "Recall": 0.979,
+        "F1_Score": 0.979,
+        "Kappa": 0.9367,
+        "Dogru_Sayi": 280,
+        "Hatali_Sayi": 6
+      },
+      {
+        "Model": "Logistic (Lojistik Reg.)",
+        "Weka_Sinif": "Logistic",
+        "Dogruluk_Yuzde": 96.5,
+        "RMSE": 0.1857,
+        "ROC_AUC": 0.989,
+        "Precision": 0.966,
+        "Recall": 0.965,
+        "F1_Score": 0.965,
+        "Kappa": 0.8958,
+        "Dogru_Sayi": 276,
+        "Hatali_Sayi": 10
+      },
+      {
+        "Model": "NaiveBayes",
+        "Weka_Sinif": "NaiveBayes",
+        "Dogruluk_Yuzde": 90.91,
+        "RMSE": 0.2591,
+        "ROC_AUC": 0.952,
+        "Precision": 0.906,
+        "Recall": 0.909,
+        "F1_Score": 0.905,
+        "Kappa": 0.7041,
+        "Dogru_Sayi": 260,
+        "Hatali_Sayi": 26
+      },
+      {
+        "Model": "RandomForest",
+        "Weka_Sinif": "RandomForest",
+        "Dogruluk_Yuzde": 89.86,
+        "RMSE": 0.2699,
+        "ROC_AUC": 0.949,
+        "Precision": 0.897,
+        "Recall": 0.899,
+        "F1_Score": 0.891,
+        "Kappa": 0.6539,
+        "Dogru_Sayi": 257,
+        "Hatali_Sayi": 29
+      },
+      {
+        "Model": "IBk (k-NN, k=5)",
+        "Weka_Sinif": "IBk",
+        "Dogruluk_Yuzde": 88.46,
+        "RMSE": 0.2809,
+        "ROC_AUC": 0.952,
+        "Precision": 0.894,
+        "Recall": 0.885,
+        "F1_Score": 0.868,
+        "Kappa": 0.5705,
+        "Dogru_Sayi": 253,
+        "Hatali_Sayi": 33
+      },
+      {
+        "Model": "J48 (Karar Ağacı)",
+        "Weka_Sinif": "J48",
+        "Dogruluk_Yuzde": 86.71,
+        "RMSE": 0.3419,
+        "ROC_AUC": 0.727,
+        "Precision": 0.86,
+        "Recall": 0.867,
+        "F1_Score": 0.86,
+        "Kappa": 0.5617,
+        "Dogru_Sayi": 248,
+        "Hatali_Sayi": 38
+      }
+    ],
+    "orig_reference": [
+      {
+        "Model": "NaiveBayes",
+        "Dogruluk_Yuzde": 73.08,
+        "RMSE": 0.4548,
+        "ROC_AUC": 0.703
+      },
+      {
+        "Model": "IBk (k-NN, k=5)",
+        "Dogruluk_Yuzde": 73.43,
+        "RMSE": 0.4394,
+        "ROC_AUC": 0.661
+      },
+      {
+        "Model": "RandomForest",
+        "Dogruluk_Yuzde": 70.98,
+        "RMSE": 0.456,
+        "ROC_AUC": 0.648
+      },
+      {
+        "Model": "MultilayerPerceptron (MLP)",
+        "Dogruluk_Yuzde": 67.83,
+        "RMSE": 0.532,
+        "ROC_AUC": 0.633
+      },
+      {
+        "Model": "Logistic (Lojistik Reg.)",
+        "Dogruluk_Yuzde": 69.93,
+        "RMSE": 0.4666,
+        "ROC_AUC": 0.632
+      },
+      {
+        "Model": "SMO (SVM)",
+        "Dogruluk_Yuzde": 68.18,
+        "RMSE": 0.5641,
+        "ROC_AUC": 0.577
+      },
+      {
+        "Model": "J48 (Karar Ağacı)",
+        "Dogruluk_Yuzde": 74.13,
+        "RMSE": 0.4492,
+        "ROC_AUC": 0.556
+      }
+    ]
+  },
+  "unknown_prediction": {
+    "n_train": 256,
+    "n_test": 30,
+    "correct_count": 29,
+    "accuracy_pct": 96.67,
+    "rmse": 0.1826,
+    "roc_auc": 0.944
+  }
+}

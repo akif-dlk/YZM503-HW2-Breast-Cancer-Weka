@@ -1,0 +1,100 @@
+
+=== Classifier model (full training set) ===
+
+J48 pruned tree
+------------------
+
+node-caps = yes
+|   menopause = lt40: cluster1 (0.4)
+|   menopause = ge40
+|   |   deg-malig = 1: cluster1 (0.6)
+|   |   deg-malig = 2: cluster1 (10.0)
+|   |   deg-malig = 3
+|   |   |   breast-quad = left_up: cluster1 (3.2)
+|   |   |   breast-quad = left_low: cluster2 (6.2/0.2)
+|   |   |   breast-quad = right_up: cluster2 (1.0)
+|   |   |   breast-quad = right_low: cluster1 (3.0/1.0)
+|   |   |   breast-quad = central: cluster2 (1.0)
+|   menopause = premeno
+|   |   deg-malig = 1: cluster2 (0.0)
+|   |   deg-malig = 2
+|   |   |   inv-nodes = 0-2: cluster1 (2.2)
+|   |   |   inv-nodes = 3-5: cluster2 (9.0)
+|   |   |   inv-nodes = 6-8: cluster1 (2.0)
+|   |   |   inv-nodes = 9-11: cluster2 (3.0/1.0)
+|   |   |   inv-nodes = 12-14: cluster2 (0.0)
+|   |   |   inv-nodes = 15-17: cluster2 (0.0)
+|   |   |   inv-nodes = 18-20: cluster2 (0.0)
+|   |   |   inv-nodes = 21-23: cluster2 (0.0)
+|   |   |   inv-nodes = 24-26: cluster2 (0.0)
+|   |   |   inv-nodes = 27-29: cluster2 (0.0)
+|   |   |   inv-nodes = 30-32: cluster2 (0.0)
+|   |   |   inv-nodes = 33-35: cluster2 (0.0)
+|   |   |   inv-nodes = 36-39: cluster2 (0.0)
+|   |   deg-malig = 3: cluster2 (16.0)
+node-caps = no: cluster1 (228.39/24.0)
+
+Number of Leaves  : 	24
+
+Size of the tree : 	30
+
+
+Time taken to build model: 0.11 seconds
+
+Time taken to test model on training data: 0.01 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances         260               90.9091 %
+Incorrectly Classified Instances        26                9.0909 %
+Kappa statistic                          0.6786
+Mean absolute error                      0.1609
+Root mean squared error                  0.2828
+Relative absolute error                 48.3528 %
+Root relative squared error             69.4577 %
+Total Number of Instances              286     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.996    0.417    0.900      0.996    0.945      0.711    0.817     0.913     cluster1
+                 0.583    0.004    0.972      0.583    0.729      0.711    0.817     0.689     cluster2
+Weighted Avg.    0.909    0.330    0.915      0.909    0.900      0.711    0.817     0.866     
+
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 225   1 |   a = cluster1
+  25  35 |   b = cluster2
+
+Time taken to perform cross-validation: 0.04 seconds
+
+
+=== Stratified cross-validation ===
+
+Correctly Classified Instances         248               86.7133 %
+Incorrectly Classified Instances        38               13.2867 %
+Kappa statistic                          0.5617
+Mean absolute error                      0.2081
+Root mean squared error                  0.3419
+Relative absolute error                 62.5247 %
+Root relative squared error             83.9796 %
+Total Number of Instances              286     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.947    0.433    0.892      0.947    0.918      0.569    0.727     0.873     cluster1
+                 0.567    0.053    0.739      0.567    0.642      0.569    0.727     0.566     cluster2
+Weighted Avg.    0.867    0.354    0.860      0.867    0.860      0.569    0.727     0.808     
+
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 214  12 |   a = cluster1
+  26  34 |   b = cluster2
+

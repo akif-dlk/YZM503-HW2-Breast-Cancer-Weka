@@ -1,0 +1,52 @@
+
+
+=== Clustering stats for training data ===
+
+
+kMeans
+======
+
+Number of iterations: 4
+Within cluster sum of squared errors: 1117.0
+
+Initial starting points (random):
+
+Cluster 0: 70-79,ge40,20-24,0-2,no,3,left,left_up,no
+Cluster 1: 30-39,premeno,35-39,9-11,yes,3,left,left_low,no
+
+Missing values globally replaced with mean/mode
+
+Final cluster centroids:
+                           Cluster#
+Attribute      Full Data          0          1
+                 (286.0)    (226.0)     (60.0)
+==============================================
+age                50-59      50-59      40-49
+menopause        premeno       ge40    premeno
+tumor-size         30-34      30-34      20-24
+inv-nodes            0-2        0-2        3-5
+node-caps             no         no        yes
+deg-malig              2          2          3
+breast              left       left       left
+breast-quad     left_low    left_up   left_low
+irradiat              no         no         no
+
+
+Clustered Instances
+
+0      226 ( 79%)
+1       60 ( 21%)
+
+
+Class attribute: Class
+Classes to Clusters:
+
+   0   1  <-- assigned to cluster
+ 172  29 | no-recurrence-events
+  54  31 | recurrence-events
+
+Cluster 0 <-- no-recurrence-events
+Cluster 1 <-- recurrence-events
+
+Incorrectly clustered instances :	83.0	 29.021  %
+

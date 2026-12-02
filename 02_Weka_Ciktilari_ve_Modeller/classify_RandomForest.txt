@@ -1,0 +1,70 @@
+
+Options: -I 100 -S 42 
+
+=== Classifier model (full training set) ===
+
+RandomForest
+
+Bagging with 100 iterations and base learner
+
+weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 42 -do-not-check-capabilities
+
+Time taken to build model: 0.2 seconds
+
+Time taken to test model on training data: 0.02 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances         286              100      %
+Incorrectly Classified Instances         0                0      %
+Kappa statistic                          1     
+Mean absolute error                      0.0605
+Root mean squared error                  0.1014
+Relative absolute error                 18.196  %
+Root relative squared error             24.9057 %
+Total Number of Instances              286     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 1.000    0.000    1.000      1.000    1.000      1.000    1.000     1.000     cluster1
+                 1.000    0.000    1.000      1.000    1.000      1.000    1.000     1.000     cluster2
+Weighted Avg.    1.000    0.000    1.000      1.000    1.000      1.000    1.000     1.000     
+
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 226   0 |   a = cluster1
+   0  60 |   b = cluster2
+
+Time taken to perform cross-validation: 0.35 seconds
+
+
+=== Stratified cross-validation ===
+
+Correctly Classified Instances         257               89.8601 %
+Incorrectly Classified Instances        29               10.1399 %
+Kappa statistic                          0.6539
+Mean absolute error                      0.1688
+Root mean squared error                  0.2699
+Relative absolute error                 50.72   %
+Root relative squared error             66.2854 %
+Total Number of Instances              286     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.978    0.400    0.902      0.978    0.938      0.671    0.949     0.985     cluster1
+                 0.600    0.022    0.878      0.600    0.713      0.671    0.949     0.872     cluster2
+Weighted Avg.    0.899    0.321    0.897      0.899    0.891      0.671    0.949     0.962     
+
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 221   5 |   a = cluster1
+  24  36 |   b = cluster2
+

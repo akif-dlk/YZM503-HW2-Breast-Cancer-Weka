@@ -1,0 +1,68 @@
+
+Options: -K 5 
+
+=== Classifier model (full training set) ===
+
+IB1 instance-based classifier
+using 5 nearest neighbour(s) for classification
+
+
+Time taken to build model: 0.11 seconds
+
+Time taken to test model on training data: 0.06 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances         261               91.2587 %
+Incorrectly Classified Instances        25                8.7413 %
+Kappa statistic                          0.6932
+Mean absolute error                      0.1456
+Root mean squared error                  0.2501
+Relative absolute error                 43.7454 %
+Root relative squared error             61.4273 %
+Total Number of Instances              286     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.996    0.400    0.904      0.996    0.947      0.723    0.977     0.994     cluster1
+                 0.600    0.004    0.973      0.600    0.742      0.723    0.977     0.915     cluster2
+Weighted Avg.    0.913    0.317    0.918      0.913    0.904      0.723    0.977     0.977     
+
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 225   1 |   a = cluster1
+  24  36 |   b = cluster2
+
+Time taken to perform cross-validation: 0.04 seconds
+
+
+=== Stratified cross-validation ===
+
+Correctly Classified Instances         253               88.4615 %
+Incorrectly Classified Instances        33               11.5385 %
+Kappa statistic                          0.5705
+Mean absolute error                      0.1688
+Root mean squared error                  0.2809
+Relative absolute error                 50.7056 %
+Root relative squared error             68.9789 %
+Total Number of Instances              286     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.996    0.533    0.875      0.996    0.932      0.623    0.952     0.987     cluster1
+                 0.467    0.004    0.966      0.467    0.629      0.623    0.952     0.856     cluster2
+Weighted Avg.    0.885    0.422    0.894      0.885    0.868      0.623    0.952     0.960     
+
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 225   1 |   a = cluster1
+  32  28 |   b = cluster2
+

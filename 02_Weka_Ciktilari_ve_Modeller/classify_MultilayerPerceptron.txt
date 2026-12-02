@@ -1,0 +1,1403 @@
+
+Options: -S 42 
+
+=== Classifier model (full training set) ===
+
+Sigmoid Node 0
+    Inputs    Weights
+    Threshold    -1.8939425482507217
+    Node 2    0.693345184339525
+    Node 3    1.639049664791196
+    Node 4    -2.9565915298535566
+    Node 5    1.5091883028266284
+    Node 6    2.0453091067194085
+    Node 7    0.24808469358898713
+    Node 8    0.2804009359769791
+    Node 9    2.508585896227541
+    Node 10    -1.377544393499168
+    Node 11    0.41930870881385174
+    Node 12    -0.16203575433131387
+    Node 13    0.9280189812242933
+    Node 14    0.26727732349328615
+    Node 15    2.1393536012804355
+    Node 16    0.9691861581293147
+    Node 17    -1.5859668483829092
+    Node 18    1.1989020453216397
+    Node 19    -1.989975249178539
+    Node 20    -0.726997003416636
+    Node 21    -1.4134980996821138
+    Node 22    1.3098556305618798
+    Node 23    1.437730720293783
+    Node 24    1.6592119287752203
+    Node 25    0.5514745275066304
+    Node 26    0.32568351775824994
+Sigmoid Node 1
+    Inputs    Weights
+    Threshold    1.9002878091093804
+    Node 2    -0.7102639490018419
+    Node 3    -1.6595302110691579
+    Node 4    2.9417063907696113
+    Node 5    -1.498546612015734
+    Node 6    -2.0585676742078927
+    Node 7    -0.3315357305981255
+    Node 8    -0.22401064786781055
+    Node 9    -2.495603842395752
+    Node 10    1.3626663999655084
+    Node 11    -0.4535296300886838
+    Node 12    0.1562897573045062
+    Node 13    -0.8574403898591189
+    Node 14    -0.23206277032654637
+    Node 15    -2.1539922214314515
+    Node 16    -1.0098051715602896
+    Node 17    1.5906980311421715
+    Node 18    -1.2466378695378875
+    Node 19    1.9779861535771541
+    Node 20    0.763383104842577
+    Node 21    1.406173709435462
+    Node 22    -1.3034656416019526
+    Node 23    -1.3831657698377666
+    Node 24    -1.6964754465664627
+    Node 25    -0.5091827040897079
+    Node 26    -0.3034736198066898
+Sigmoid Node 2
+    Inputs    Weights
+    Threshold    -0.007298511779304681
+    Attrib age=10-19    0.04679353784977083
+    Attrib age=20-29    0.06282867949018714
+    Attrib age=30-39    -0.04081153192309119
+    Attrib age=40-49    -0.46760716156320264
+    Attrib age=50-59    0.2824839401360433
+    Attrib age=60-69    0.16138307230967583
+    Attrib age=70-79    0.07700815755149458
+    Attrib age=80-89    -0.04165301720864614
+    Attrib age=90-99    0.0035468465531484084
+    Attrib menopause=lt40    0.0401623018937577
+    Attrib menopause=ge40    0.27911401471598735
+    Attrib menopause=premeno    -0.38547753265130236
+    Attrib tumor-size=0-4    -0.03602631448341691
+    Attrib tumor-size=5-9    -0.06075626459033017
+    Attrib tumor-size=10-14    0.1664123918716328
+    Attrib tumor-size=15-19    0.021533981831187446
+    Attrib tumor-size=20-24    -0.31607837021048624
+    Attrib tumor-size=25-29    0.0561251777149132
+    Attrib tumor-size=30-34    0.3921991181315712
+    Attrib tumor-size=35-39    -0.0993538341874341
+    Attrib tumor-size=40-44    -0.02294483508003856
+    Attrib tumor-size=45-49    0.04229483296171473
+    Attrib tumor-size=50-54    0.06502240495818255
+    Attrib tumor-size=55-59    -0.036282328803324965
+    Attrib inv-nodes=0-2    0.5418142096835048
+    Attrib inv-nodes=3-5    -0.3290960471575783
+    Attrib inv-nodes=6-8    -0.16004550641373175
+    Attrib inv-nodes=9-11    0.018605499210227194
+    Attrib inv-nodes=12-14    -0.01952863243980061
+    Attrib inv-nodes=15-17    0.04955447665367765
+    Attrib inv-nodes=18-20    -0.0469506400639326
+    Attrib inv-nodes=21-23    -0.01713463112266777
+    Attrib inv-nodes=24-26    -0.026291864935821224
+    Attrib inv-nodes=27-29    0.014878163589562482
+    Attrib inv-nodes=30-32    0.0022580032300148836
+    Attrib inv-nodes=33-35    -0.036653973178736414
+    Attrib inv-nodes=36-39    -0.033305954538451144
+    Attrib node-caps=no    0.6166142251463734
+    Attrib deg-malig=1    -0.032959810120188
+    Attrib deg-malig=2    0.3804513871773803
+    Attrib deg-malig=3    -0.35762278593713254
+    Attrib breast=right    0.030532512395128504
+    Attrib breast-quad=left_up    0.3871663830129737
+    Attrib breast-quad=left_low    -0.3714056062790298
+    Attrib breast-quad=right_up    -0.005001545248334073
+    Attrib breast-quad=right_low    0.001685227244219975
+    Attrib breast-quad=central    -0.05197700159326464
+    Attrib irradiat=no    -0.007295885834174101
+Sigmoid Node 3
+    Inputs    Weights
+    Threshold    0.012335965257202262
+    Attrib age=10-19    -0.044529047830238117
+    Attrib age=20-29    -0.08147882718092278
+    Attrib age=30-39    -0.07659430513989962
+    Attrib age=40-49    -0.9927076972230265
+    Attrib age=50-59    0.5148691731005529
+    Attrib age=60-69    0.41909986683177436
+    Attrib age=70-79    -0.013833851803377414
+    Attrib age=80-89    -0.006344229212092566
+    Attrib age=90-99    -0.030140758209226792
+    Attrib menopause=lt40    0.06660300801875692
+    Attrib menopause=ge40    0.6834258491716719
+    Attrib menopause=premeno    -0.8015010692026958
+    Attrib tumor-size=0-4    -0.043661962768406705
+    Attrib tumor-size=5-9    -0.14251891161878374
+    Attrib tumor-size=10-14    0.21293613637328135
+    Attrib tumor-size=15-19    0.03923591433046062
+    Attrib tumor-size=20-24    -0.7960185895920692
+    Attrib tumor-size=25-29    0.05361970117446696
+    Attrib tumor-size=30-34    0.6848598352579623
+    Attrib tumor-size=35-39    -0.3276057673538977
+    Attrib tumor-size=40-44    -0.05463585660606633
+    Attrib tumor-size=45-49    -0.11667836079615256
+    Attrib tumor-size=50-54    0.16766565487743484
+    Attrib tumor-size=55-59    0.013636993505522554
+    Attrib inv-nodes=0-2    1.0428453074311197
+    Attrib inv-nodes=3-5    -0.6215552382317205
+    Attrib inv-nodes=6-8    -0.31133636539136317
+    Attrib inv-nodes=9-11    -0.08640341988424761
+    Attrib inv-nodes=12-14    -0.1313100234378401
+    Attrib inv-nodes=15-17    0.09581536605937326
+    Attrib inv-nodes=18-20    -0.041350967734414316
+    Attrib inv-nodes=21-23    0.024677101715557717
+    Attrib inv-nodes=24-26    -0.024399257398445322
+    Attrib inv-nodes=27-29    0.04322798751778299
+    Attrib inv-nodes=30-32    0.0016911936033371586
+    Attrib inv-nodes=33-35    -0.04124458026520587
+    Attrib inv-nodes=36-39    -0.04628258950086642
+    Attrib node-caps=no    1.228958657572955
+    Attrib deg-malig=1    -0.012221858439284838
+    Attrib deg-malig=2    0.8163635983364063
+    Attrib deg-malig=3    -0.7962280888398477
+    Attrib breast=right    0.09558058363091368
+    Attrib breast-quad=left_up    0.748012194100739
+    Attrib breast-quad=left_low    -0.7690197965976929
+    Attrib breast-quad=right_up    -0.036094281534258046
+    Attrib breast-quad=right_low    0.006584470017687207
+    Attrib breast-quad=central    -0.12663241771250658
+    Attrib irradiat=no    0.06455236601034701
+Sigmoid Node 4
+    Inputs    Weights
+    Threshold    -0.09542339887681253
+    Attrib age=10-19    -0.02335569592664848
+    Attrib age=20-29    0.058498361932210405
+    Attrib age=30-39    0.047632517963002025
+    Attrib age=40-49    1.2862347922858228
+    Attrib age=50-59    -0.6174642088900355
+    Attrib age=60-69    -0.6285038280678332
+    Attrib age=70-79    0.01779967778417765
+    Attrib age=80-89    0.006087772048356435
+    Attrib age=90-99    0.01472100360421863
+    Attrib menopause=lt40    -0.053865303221604724
+    Attrib menopause=ge40    -0.9060308886441047
+    Attrib menopause=premeno    1.0374698823734425
+    Attrib tumor-size=0-4    0.0656575049792769
+    Attrib tumor-size=5-9    0.18801348490246383
+    Attrib tumor-size=10-14    -0.22455107036046543
+    Attrib tumor-size=15-19    -0.10425301145548765
+    Attrib tumor-size=20-24    1.0243086094283596
+    Attrib tumor-size=25-29    0.00950186494173291
+    Attrib tumor-size=30-34    -0.9607916956777711
+    Attrib tumor-size=35-39    0.39720368565733416
+    Attrib tumor-size=40-44    0.05529593831749569
+    Attrib tumor-size=45-49    0.15746547477381487
+    Attrib tumor-size=50-54    -0.20340778340328539
+    Attrib tumor-size=55-59    0.015055639744460475
+    Attrib inv-nodes=0-2    -1.268302222230368
+    Attrib inv-nodes=3-5    0.9015459068493146
+    Attrib inv-nodes=6-8    0.47665394414104545
+    Attrib inv-nodes=9-11    0.1326597803723489
+    Attrib inv-nodes=12-14    0.1252058969690818
+    Attrib inv-nodes=15-17    -0.06542446838465028
+    Attrib inv-nodes=18-20    -0.016999314887905195
+    Attrib inv-nodes=21-23    0.033491660147225946
+    Attrib inv-nodes=24-26    0.1208069564096027
+    Attrib inv-nodes=27-29    -0.038383060345312886
+    Attrib inv-nodes=30-32    -0.006488088642066736
+    Attrib inv-nodes=33-35    -0.00743386895857967
+    Attrib inv-nodes=36-39    0.007320644554074315
+    Attrib node-caps=no    -1.707048601176996
+    Attrib deg-malig=1    0.003133462524687013
+    Attrib deg-malig=2    -1.0567693168605183
+    Attrib deg-malig=3    1.0435453067617033
+    Attrib breast=right    -0.06486450963672556
+    Attrib breast-quad=left_up    -1.0005039944793357
+    Attrib breast-quad=left_low    1.0074461042161378
+    Attrib breast-quad=right_up    0.0031146782738815607
+    Attrib breast-quad=right_low    -0.0014210203317462852
+    Attrib breast-quad=central    0.14753307108861852
+    Attrib irradiat=no    0.022341298987338488
+Sigmoid Node 5
+    Inputs    Weights
+    Threshold    -0.004375499432121754
+    Attrib age=10-19    -0.01600018398479785
+    Attrib age=20-29    -0.03339390729921223
+    Attrib age=30-39    -0.024588535210993266
+    Attrib age=40-49    -0.8880819622836532
+    Attrib age=50-59    0.4839364950065251
+    Attrib age=60-69    0.4042239684411814
+    Attrib age=70-79    -2.322321710033339E-4
+    Attrib age=80-89    -0.009149236534880464
+    Attrib age=90-99    -0.016704906679460542
+    Attrib menopause=lt40    0.11844216517265098
+    Attrib menopause=ge40    0.6363048977824476
+    Attrib menopause=premeno    -0.7274231642753621
+    Attrib tumor-size=0-4    -0.019945209377795453
+    Attrib tumor-size=5-9    -0.15724241148724147
+    Attrib tumor-size=10-14    0.1404422721477041
+    Attrib tumor-size=15-19    0.08359821924851381
+    Attrib tumor-size=20-24    -0.7529566376122331
+    Attrib tumor-size=25-29    0.028935438395792486
+    Attrib tumor-size=30-34    0.6685943283922338
+    Attrib tumor-size=35-39    -0.2972786218449205
+    Attrib tumor-size=40-44    -0.09473951096498173
+    Attrib tumor-size=45-49    -0.08921816879368938
+    Attrib tumor-size=50-54    0.1327801144236127
+    Attrib tumor-size=55-59    1.0360827819212715E-4
+    Attrib inv-nodes=0-2    0.8977040317244944
+    Attrib inv-nodes=3-5    -0.6284165689810763
+    Attrib inv-nodes=6-8    -0.29357532572529776
+    Attrib inv-nodes=9-11    -0.04503140108530478
+    Attrib inv-nodes=12-14    -0.13562472009834778
+    Attrib inv-nodes=15-17    0.08726776734890561
+    Attrib inv-nodes=18-20    -0.010263033550782577
+    Attrib inv-nodes=21-23    -0.04356799480524146
+    Attrib inv-nodes=24-26    -0.06331213797412902
+    Attrib inv-nodes=27-29    -0.0218337672324746
+    Attrib inv-nodes=30-32    -0.03124181397376924
+    Attrib inv-nodes=33-35    -0.0016351419190616528
+    Attrib inv-nodes=36-39    0.0057746833643163575
+    Attrib node-caps=no    1.1765649468423194
+    Attrib deg-malig=1    -0.037132584014709515
+    Attrib deg-malig=2    0.7045722943222075
+    Attrib deg-malig=3    -0.7924950860473908
+    Attrib breast=right    0.08689791189176063
+    Attrib breast-quad=left_up    0.6772998096851848
+    Attrib breast-quad=left_low    -0.6653925187022812
+    Attrib breast-quad=right_up    -0.011606255452683829
+    Attrib breast-quad=right_low    0.015656200717732993
+    Attrib breast-quad=central    -0.08279925710935968
+    Attrib irradiat=no    0.05654650653033336
+Sigmoid Node 6
+    Inputs    Weights
+    Threshold    0.05730859425452517
+    Attrib age=10-19    0.01053218598587271
+    Attrib age=20-29    -0.031485383775246234
+    Attrib age=30-39    -0.05214696481092534
+    Attrib age=40-49    -1.2000357803808488
+    Attrib age=50-59    0.5585142313470682
+    Attrib age=60-69    0.48473595675615966
+    Attrib age=70-79    0.0325693856402907
+    Attrib age=80-89    0.0149145174514754
+    Attrib age=90-99    -0.017233616020959255
+    Attrib menopause=lt40    0.0937423567818468
+    Attrib menopause=ge40    0.84083900074595
+    Attrib menopause=premeno    -0.976551479472262
+    Attrib tumor-size=0-4    -0.057927394669900295
+    Attrib tumor-size=5-9    -0.1580673176741822
+    Attrib tumor-size=10-14    0.1818592059310829
+    Attrib tumor-size=15-19    0.08609393926193798
+    Attrib tumor-size=20-24    -0.9554381498564098
+    Attrib tumor-size=25-29    0.005746667220758421
+    Attrib tumor-size=30-34    0.8382789540958838
+    Attrib tumor-size=35-39    -0.404037673765284
+    Attrib tumor-size=40-44    -0.050506169717302984
+    Attrib tumor-size=45-49    -0.10277693862259062
+    Attrib tumor-size=50-54    0.13015052627038115
+    Attrib tumor-size=55-59    -0.03476034371756163
+    Attrib inv-nodes=0-2    1.2073837296498804
+    Attrib inv-nodes=3-5    -0.7770875119032798
+    Attrib inv-nodes=6-8    -0.42392683866850983
+    Attrib inv-nodes=9-11    -0.12426476156627289
+    Attrib inv-nodes=12-14    -0.14875927376157808
+    Attrib inv-nodes=15-17    0.08523537661631982
+    Attrib inv-nodes=18-20    -0.0413130289565683
+    Attrib inv-nodes=21-23    0.04977994216024002
+    Attrib inv-nodes=24-26    -0.09927565483177647
+    Attrib inv-nodes=27-29    -0.03521934926609094
+    Attrib inv-nodes=30-32    0.004996378199231141
+    Attrib inv-nodes=33-35    0.03983533616661161
+    Attrib inv-nodes=36-39    -0.04134309687786711
+    Attrib node-caps=no    1.5331964356440089
+    Attrib deg-malig=1    -0.02741110384859759
+    Attrib deg-malig=2    0.9581759828394076
+    Attrib deg-malig=3    -0.9678301498752642
+    Attrib breast=right    0.07404538000443217
+    Attrib breast-quad=left_up    0.938372112479674
+    Attrib breast-quad=left_low    -0.9142675493496892
+    Attrib breast-quad=right_up    0.00841280364572571
+    Attrib breast-quad=right_low    0.011086053206028432
+    Attrib breast-quad=central    -0.15581596904289077
+    Attrib irradiat=no    0.006994324356523887
+Sigmoid Node 7
+    Inputs    Weights
+    Threshold    -0.02335302219011169
+    Attrib age=10-19    -0.025065211198711225
+    Attrib age=20-29    0.06089132389207559
+    Attrib age=30-39    0.045041088995848445
+    Attrib age=40-49    -0.2422037191357375
+    Attrib age=50-59    0.2220874845878046
+    Attrib age=60-69    0.09334700308452012
+    Attrib age=70-79    0.07033293953463614
+    Attrib age=80-89    -0.046955685623646354
+    Attrib age=90-99    0.007998045380237684
+    Attrib menopause=lt40    0.05515140536010788
+    Attrib menopause=ge40    0.25474003647681065
+    Attrib menopause=premeno    -0.2374190197199224
+    Attrib tumor-size=0-4    0.06246735152220686
+    Attrib tumor-size=5-9    0.016673834513848334
+    Attrib tumor-size=10-14    0.1584562030091657
+    Attrib tumor-size=15-19    0.05449689259658102
+    Attrib tumor-size=20-24    -0.1461191351131029
+    Attrib tumor-size=25-29    0.06883799094195191
+    Attrib tumor-size=30-34    0.14596186306775105
+    Attrib tumor-size=35-39    -0.036950362241519215
+    Attrib tumor-size=40-44    -0.017602680818259546
+    Attrib tumor-size=45-49    -0.007156616440278248
+    Attrib tumor-size=50-54    0.09901061077577632
+    Attrib tumor-size=55-59    -0.04650653792921693
+    Attrib inv-nodes=0-2    0.22149013804046427
+    Attrib inv-nodes=3-5    -0.11503272106993917
+    Attrib inv-nodes=6-8    -0.014361391415252668
+    Attrib inv-nodes=9-11    -0.009058991226231234
+    Attrib inv-nodes=12-14    0.061517190385603555
+    Attrib inv-nodes=15-17    0.05198759613774612
+    Attrib inv-nodes=18-20    -0.02449839867168321
+    Attrib inv-nodes=21-23    0.033062253964998164
+    Attrib inv-nodes=24-26    0.07940016349787371
+    Attrib inv-nodes=27-29    -0.007869506517401183
+    Attrib inv-nodes=30-32    -0.01565837179048237
+    Attrib inv-nodes=33-35    0.03398096205017566
+    Attrib inv-nodes=36-39    0.038550397317866233
+    Attrib node-caps=no    0.2948866194553681
+    Attrib deg-malig=1    0.08769836200727142
+    Attrib deg-malig=2    0.16921364664124922
+    Attrib deg-malig=3    -0.2469651674068711
+    Attrib breast=right    0.049676652563186284
+    Attrib breast-quad=left_up    0.21654264981022786
+    Attrib breast-quad=left_low    -0.10841430937745015
+    Attrib breast-quad=right_up    0.03179833742929027
+    Attrib breast-quad=right_low    0.07528528304347137
+    Attrib breast-quad=central    0.026602617974344225
+    Attrib irradiat=no    0.028165473446364747
+Sigmoid Node 8
+    Inputs    Weights
+    Threshold    -0.027969798809458882
+    Attrib age=10-19    -0.048499241047467646
+    Attrib age=20-29    0.026506597605378365
+    Attrib age=30-39    0.05146928387237534
+    Attrib age=40-49    -0.25373175462417347
+    Attrib age=50-59    0.20465043662996815
+    Attrib age=60-69    0.1597729802664242
+    Attrib age=70-79    0.10216121503303786
+    Attrib age=80-89    0.041964452936217964
+    Attrib age=90-99    -0.021169104461133584
+    Attrib menopause=lt40    0.12593264199220897
+    Attrib menopause=ge40    0.14125952364365413
+    Attrib menopause=premeno    -0.1739411973982771
+    Attrib tumor-size=0-4    0.0664498746911109
+    Attrib tumor-size=5-9    0.03012823290071295
+    Attrib tumor-size=10-14    0.09453246023925586
+    Attrib tumor-size=15-19    0.04436037503196099
+    Attrib tumor-size=20-24    -0.17062909023475115
+    Attrib tumor-size=25-29    0.040122742744716236
+    Attrib tumor-size=30-34    0.13504863855612675
+    Attrib tumor-size=35-39    -0.001853696861866807
+    Attrib tumor-size=40-44    0.07355014727617627
+    Attrib tumor-size=45-49    0.05156048231921282
+    Attrib tumor-size=50-54    0.12454613408674278
+    Attrib tumor-size=55-59    0.032009909831466274
+    Attrib inv-nodes=0-2    0.2868205525226928
+    Attrib inv-nodes=3-5    -0.1343823042098163
+    Attrib inv-nodes=6-8    0.01365630174780561
+    Attrib inv-nodes=9-11    -0.011074663458233087
+    Attrib inv-nodes=12-14    0.016276841702447583
+    Attrib inv-nodes=15-17    0.024516189280578103
+    Attrib inv-nodes=18-20    -0.022341694954273086
+    Attrib inv-nodes=21-23    0.03193105382223467
+    Attrib inv-nodes=24-26    0.05046038116759554
+    Attrib inv-nodes=27-29    -0.015610134091908812
+    Attrib inv-nodes=30-32    0.030120035051317606
+    Attrib inv-nodes=33-35    0.021509647777200436
+    Attrib inv-nodes=36-39    0.018934654697896486
+    Attrib node-caps=no    0.2502796467580687
+    Attrib deg-malig=1    0.03694170542838218
+    Attrib deg-malig=2    0.20994583455405408
+    Attrib deg-malig=3    -0.18226173131035658
+    Attrib breast=right    0.07140421937282058
+    Attrib breast-quad=left_up    0.1547843732573147
+    Attrib breast-quad=left_low    -0.1521508024215359
+    Attrib breast-quad=right_up    -0.0013732609706661018
+    Attrib breast-quad=right_low    0.04532392800717607
+    Attrib breast-quad=central    0.020827368895119776
+    Attrib irradiat=no    -0.009745744414556574
+Sigmoid Node 9
+    Inputs    Weights
+    Threshold    0.1097368921157214
+    Attrib age=10-19    -0.020708929039526605
+    Attrib age=20-29    -0.03641911736552631
+    Attrib age=30-39    -0.07243900288714664
+    Attrib age=40-49    -1.4080433112215602
+    Attrib age=50-59    0.6782564417373549
+    Attrib age=60-69    0.5766006009545456
+    Attrib age=70-79    0.05569048101812104
+    Attrib age=80-89    -0.02059653651829048
+    Attrib age=90-99    -0.014434032303704249
+    Attrib menopause=lt40    0.13186272516250633
+    Attrib menopause=ge40    1.0039674119160036
+    Attrib menopause=premeno    -1.1692870659433965
+    Attrib tumor-size=0-4    -0.15426633602995224
+    Attrib tumor-size=5-9    -0.24115882550058118
+    Attrib tumor-size=10-14    0.24777663308598685
+    Attrib tumor-size=15-19    0.13656220356090557
+    Attrib tumor-size=20-24    -1.1075505142014939
+    Attrib tumor-size=25-29    0.035324420449231377
+    Attrib tumor-size=30-34    1.0600661358870318
+    Attrib tumor-size=35-39    -0.4424960318983564
+    Attrib tumor-size=40-44    -0.09407986783872246
+    Attrib tumor-size=45-49    -0.16414829276532694
+    Attrib tumor-size=50-54    0.15845422138675444
+    Attrib tumor-size=55-59    0.021944493463553233
+    Attrib inv-nodes=0-2    1.430434383597343
+    Attrib inv-nodes=3-5    -0.9631790264954432
+    Attrib inv-nodes=6-8    -0.4621952180375556
+    Attrib inv-nodes=9-11    -0.14748785918203092
+    Attrib inv-nodes=12-14    -0.14091347055509307
+    Attrib inv-nodes=15-17    0.08647320453778844
+    Attrib inv-nodes=18-20    0.0412871155752193
+    Attrib inv-nodes=21-23    -0.048288190232275145
+    Attrib inv-nodes=24-26    -0.12541212492382858
+    Attrib inv-nodes=27-29    0.01793602723736641
+    Attrib inv-nodes=30-32    -0.03802095689151217
+    Attrib inv-nodes=33-35    0.004515103739387294
+    Attrib inv-nodes=36-39    0.005920475601507283
+    Attrib node-caps=no    1.7972499989402468
+    Attrib deg-malig=1    0.008667676863317222
+    Attrib deg-malig=2    1.158690412874429
+    Attrib deg-malig=3    -1.1528425874260226
+    Attrib breast=right    0.10277450708227226
+    Attrib breast-quad=left_up    1.093255581948753
+    Attrib breast-quad=left_low    -1.0923861116039435
+    Attrib breast-quad=right_up    -0.05538813525893484
+    Attrib breast-quad=right_low    -0.030769883867685574
+    Attrib breast-quad=central    -0.1598239889311209
+    Attrib irradiat=no    0.04747505263012359
+Sigmoid Node 10
+    Inputs    Weights
+    Threshold    0.0702429888956873
+    Attrib age=10-19    -0.01698930178299074
+    Attrib age=20-29    -0.01642530311596583
+    Attrib age=30-39    0.001850434402901056
+    Attrib age=40-49    0.31560939924701303
+    Attrib age=50-59    -0.14295572305114188
+    Attrib age=60-69    -0.17328249992610018
+    Attrib age=70-79    -0.08242048376389717
+    Attrib age=80-89    -0.003139108162572214
+    Attrib age=90-99    -0.020240967743066975
+    Attrib menopause=lt40    -0.07598469392493214
+    Attrib menopause=ge40    -0.2570830275796406
+    Attrib menopause=premeno    0.2882758626769572
+    Attrib tumor-size=0-4    -0.026768436179577183
+    Attrib tumor-size=5-9    0.06036723068930727
+    Attrib tumor-size=10-14    -0.058437811092430576
+    Attrib tumor-size=15-19    -0.051747145418115245
+    Attrib tumor-size=20-24    0.3713745404437426
+    Attrib tumor-size=25-29    0.04554966259989353
+    Attrib tumor-size=30-34    -0.48596765131257663
+    Attrib tumor-size=35-39    0.13302014842882195
+    Attrib tumor-size=40-44    -0.010239265496985466
+    Attrib tumor-size=45-49    -0.009246841831634434
+    Attrib tumor-size=50-54    -0.15389502196029584
+    Attrib tumor-size=55-59    0.0018627749925548692
+    Attrib inv-nodes=0-2    -0.5712226646779454
+    Attrib inv-nodes=3-5    0.3512600066295096
+    Attrib inv-nodes=6-8    0.14295878729390776
+    Attrib inv-nodes=9-11    0.030842225305048068
+    Attrib inv-nodes=12-14    -0.017497397346626562
+    Attrib inv-nodes=15-17    -0.07724436486676003
+    Attrib inv-nodes=18-20    -0.039781936763646344
+    Attrib inv-nodes=21-23    0.03500757772409764
+    Attrib inv-nodes=24-26    -0.009968888948826731
+    Attrib inv-nodes=27-29    0.048879508171371294
+    Attrib inv-nodes=30-32    0.004891885118606457
+    Attrib inv-nodes=33-35    0.007272445512791638
+    Attrib inv-nodes=36-39    -0.021569693320672947
+    Attrib node-caps=no    -0.5828763053234113
+    Attrib deg-malig=1    0.0828162466186975
+    Attrib deg-malig=2    -0.45559944722118695
+    Attrib deg-malig=3    0.3798713156835024
+    Attrib breast=right    0.0357149310343345
+    Attrib breast-quad=left_up    -0.39896540529219054
+    Attrib breast-quad=left_low    0.4542653603681706
+    Attrib breast-quad=right_up    -0.10426136762814572
+    Attrib breast-quad=right_low    -0.02119624092812709
+    Attrib breast-quad=central    -0.05926288307454522
+    Attrib irradiat=no    0.04715849948620726
+Sigmoid Node 11
+    Inputs    Weights
+    Threshold    -0.022451779037994272
+    Attrib age=10-19    0.015420623306233061
+    Attrib age=20-29    0.033671085763261645
+    Attrib age=30-39    -0.02016347348561952
+    Attrib age=40-49    -0.34306226717400035
+    Attrib age=50-59    0.17317120081431775
+    Attrib age=60-69    0.11036676950107123
+    Attrib age=70-79    0.07648630325836259
+    Attrib age=80-89    -0.003145533223990457
+    Attrib age=90-99    -0.012270074586438785
+    Attrib menopause=lt40    0.10669714541207366
+    Attrib menopause=ge40    0.2298534058702142
+    Attrib menopause=premeno    -0.278474112777792
+    Attrib tumor-size=0-4    0.007611866145712534
+    Attrib tumor-size=5-9    0.003060451975202225
+    Attrib tumor-size=10-14    0.09748504173812762
+    Attrib tumor-size=15-19    0.06363097301873283
+    Attrib tumor-size=20-24    -0.25250502587797435
+    Attrib tumor-size=25-29    0.022005405513421505
+    Attrib tumor-size=30-34    0.24524292988155594
+    Attrib tumor-size=35-39    -0.07905679241612994
+    Attrib tumor-size=40-44    0.05444810624891273
+    Attrib tumor-size=45-49    -0.010657858756504787
+    Attrib tumor-size=50-54    0.043603527912231606
+    Attrib tumor-size=55-59    0.0396206353922442
+    Attrib inv-nodes=0-2    0.36691821449494444
+    Attrib inv-nodes=3-5    -0.19846252688044194
+    Attrib inv-nodes=6-8    -0.08181043664797798
+    Attrib inv-nodes=9-11    0.04845196864424178
+    Attrib inv-nodes=12-14    0.03593530992775887
+    Attrib inv-nodes=15-17    0.07293987456473884
+    Attrib inv-nodes=18-20    0.03402331896954423
+    Attrib inv-nodes=21-23    0.04104743003625566
+    Attrib inv-nodes=24-26    0.016915870061840442
+    Attrib inv-nodes=27-29    -0.026618568731204474
+    Attrib inv-nodes=30-32    -0.01174709455481271
+    Attrib inv-nodes=33-35    0.009676297925986233
+    Attrib inv-nodes=36-39    0.040912927842407756
+    Attrib node-caps=no    0.3965504935976951
+    Attrib deg-malig=1    0.037596017374404746
+    Attrib deg-malig=2    0.295984500025374
+    Attrib deg-malig=3    -0.3306894602479922
+    Attrib breast=right    0.003600185672332378
+    Attrib breast-quad=left_up    0.20994614285742674
+    Attrib breast-quad=left_low    -0.1862467139038022
+    Attrib breast-quad=right_up    0.05310623605823967
+    Attrib breast-quad=right_low    0.0886060897148029
+    Attrib breast-quad=central    0.05447362501770268
+    Attrib irradiat=no    0.0532206954983556
+Sigmoid Node 12
+    Inputs    Weights
+    Threshold    -0.03634643894296466
+    Attrib age=10-19    0.013446058980529765
+    Attrib age=20-29    0.0695075655767155
+    Attrib age=30-39    0.008335631437250393
+    Attrib age=40-49    -0.05466257422836809
+    Attrib age=50-59    0.06066083117786835
+    Attrib age=60-69    0.05910327300165713
+    Attrib age=70-79    0.07438635928748435
+    Attrib age=80-89    0.031080844476918598
+    Attrib age=90-99    0.0015489673761594352
+    Attrib menopause=lt40    0.05431465606262699
+    Attrib menopause=ge40    -0.002062266796356253
+    Attrib menopause=premeno    -0.007418870822373545
+    Attrib tumor-size=0-4    0.06466380775117996
+    Attrib tumor-size=5-9    0.05494563145633454
+    Attrib tumor-size=10-14    0.038831933076220265
+    Attrib tumor-size=15-19    0.002867017981140037
+    Attrib tumor-size=20-24    -0.0031106398442158336
+    Attrib tumor-size=25-29    0.0756879908306124
+    Attrib tumor-size=30-34    0.015433994001817544
+    Attrib tumor-size=35-39    -0.007210478343522936
+    Attrib tumor-size=40-44    0.010694287698526699
+    Attrib tumor-size=45-49    -0.004398992777054504
+    Attrib tumor-size=50-54    0.07398925993610504
+    Attrib tumor-size=55-59    0.020055928436257503
+    Attrib inv-nodes=0-2    0.08125751549456608
+    Attrib inv-nodes=3-5    0.0484649381299569
+    Attrib inv-nodes=6-8    0.0325833949839551
+    Attrib inv-nodes=9-11    -0.011883787760641222
+    Attrib inv-nodes=12-14    -0.0026525103608758946
+    Attrib inv-nodes=15-17    -0.01655354855604644
+    Attrib inv-nodes=18-20    -0.0015562960648818763
+    Attrib inv-nodes=21-23    0.014796426351598738
+    Attrib inv-nodes=24-26    -0.004792621984554597
+    Attrib inv-nodes=27-29    0.012682502751543895
+    Attrib inv-nodes=30-32    -0.03044370844204708
+    Attrib inv-nodes=33-35    0.012734523193574238
+    Attrib inv-nodes=36-39    0.024158179013860803
+    Attrib node-caps=no    -0.00943092008527474
+    Attrib deg-malig=1    0.06225488553985388
+    Attrib deg-malig=2    -0.0153699571286946
+    Attrib deg-malig=3    -0.0036276552192595103
+    Attrib breast=right    0.04389425806688136
+    Attrib breast-quad=left_up    0.006454291724828572
+    Attrib breast-quad=left_low    -0.04660576977591737
+    Attrib breast-quad=right_up    -0.01662206411983089
+    Attrib breast-quad=right_low    0.06189805593239738
+    Attrib breast-quad=central    0.08550141587341936
+    Attrib irradiat=no    0.016040203349667537
+Sigmoid Node 13
+    Inputs    Weights
+    Threshold    -0.010209545119743575
+    Attrib age=10-19    -0.0016507334274513882
+    Attrib age=20-29    0.01155994214363713
+    Attrib age=30-39    0.001526275724561182
+    Attrib age=40-49    -0.5695980422592812
+    Attrib age=50-59    0.34119489674391734
+    Attrib age=60-69    0.18926926396442895
+    Attrib age=70-79    0.07346108472605317
+    Attrib age=80-89    -0.03482888389758581
+    Attrib age=90-99    -0.012908445291971382
+    Attrib menopause=lt40    0.07768148776343974
+    Attrib menopause=ge40    0.4192019991124834
+    Attrib menopause=premeno    -0.3960499561226482
+    Attrib tumor-size=0-4    -0.04777107535070467
+    Attrib tumor-size=5-9    -0.09026456254318532
+    Attrib tumor-size=10-14    0.18783450978398752
+    Attrib tumor-size=15-19    0.08207318838058575
+    Attrib tumor-size=20-24    -0.45712639101318725
+    Attrib tumor-size=25-29    0.02139170968083759
+    Attrib tumor-size=30-34    0.45013083014945876
+    Attrib tumor-size=35-39    -0.18990030092722598
+    Attrib tumor-size=40-44    0.009398167955892373
+    Attrib tumor-size=45-49    -0.036087026784989734
+    Attrib tumor-size=50-54    0.101679169023997
+    Attrib tumor-size=55-59    0.005725688096142358
+    Attrib inv-nodes=0-2    0.6536086672892049
+    Attrib inv-nodes=3-5    -0.4076423208996566
+    Attrib inv-nodes=6-8    -0.13141436178042323
+    Attrib inv-nodes=9-11    -0.019690620928166244
+    Attrib inv-nodes=12-14    -0.07299078209897446
+    Attrib inv-nodes=15-17    0.06557905378568755
+    Attrib inv-nodes=18-20    -0.014116818373347328
+    Attrib inv-nodes=21-23    -0.011996739328592007
+    Attrib inv-nodes=24-26    -0.052144391492860945
+    Attrib inv-nodes=27-29    0.04648831237070315
+    Attrib inv-nodes=30-32    0.047024019767153424
+    Attrib inv-nodes=33-35    -0.014236924887284653
+    Attrib inv-nodes=36-39    -0.022667291111070444
+    Attrib node-caps=no    0.7369274937433938
+    Attrib deg-malig=1    -0.023839566064474536
+    Attrib deg-malig=2    0.47565733842130636
+    Attrib deg-malig=3    -0.48147450244561085
+    Attrib breast=right    0.03340357417244765
+    Attrib breast-quad=left_up    0.44189429959995175
+    Attrib breast-quad=left_low    -0.4347426404028821
+    Attrib breast-quad=right_up    -0.020986650395172723
+    Attrib breast-quad=right_low    -0.005625904947601729
+    Attrib breast-quad=central    -0.04465453367604838
+    Attrib irradiat=no    0.06139461545436593
+Sigmoid Node 14
+    Inputs    Weights
+    Threshold    -0.06846442081342863
+    Attrib age=10-19    -0.028238237534857682
+    Attrib age=20-29    0.10592371606168186
+    Attrib age=30-39    -0.017189004494559276
+    Attrib age=40-49    -0.22116518906021204
+    Attrib age=50-59    0.17760629266506048
+    Attrib age=60-69    0.09793092679340747
+    Attrib age=70-79    0.04226122234781361
+    Attrib age=80-89    0.04346510410849996
+    Attrib age=90-99    0.014223979479972143
+    Attrib menopause=lt40    0.05721934745430071
+    Attrib menopause=ge40    0.1997183276292509
+    Attrib menopause=premeno    -0.2533144068537478
+    Attrib tumor-size=0-4    0.024072342229618463
+    Attrib tumor-size=5-9    0.06095629814660566
+    Attrib tumor-size=10-14    0.13269616346157503
+    Attrib tumor-size=15-19    0.11266408443412605
+    Attrib tumor-size=20-24    -0.12255863090870477
+    Attrib tumor-size=25-29    0.09963570099795005
+    Attrib tumor-size=30-34    0.20508312308273077
+    Attrib tumor-size=35-39    0.02018159846011311
+    Attrib tumor-size=40-44    0.015451592042448769
+    Attrib tumor-size=45-49    0.021426730323605883
+    Attrib tumor-size=50-54    0.09032271830271085
+    Attrib tumor-size=55-59    -0.01727816175207414
+    Attrib inv-nodes=0-2    0.21952142999544827
+    Attrib inv-nodes=3-5    -0.11331510592813726
+    Attrib inv-nodes=6-8    -0.003079354062745696
+    Attrib inv-nodes=9-11    0.010035843904263925
+    Attrib inv-nodes=12-14    -0.00759447787653252
+    Attrib inv-nodes=15-17    0.04431945954054565
+    Attrib inv-nodes=18-20    0.04396996031685799
+    Attrib inv-nodes=21-23    0.009775391323751582
+    Attrib inv-nodes=24-26    0.03901776165532431
+    Attrib inv-nodes=27-29    0.0244488725776352
+    Attrib inv-nodes=30-32    -0.015276442766737508
+    Attrib inv-nodes=33-35    0.03612629311577119
+    Attrib inv-nodes=36-39    0.02617482209421343
+    Attrib node-caps=no    0.22583474403580917
+    Attrib deg-malig=1    0.06657056890728669
+    Attrib deg-malig=2    0.15694066288100156
+    Attrib deg-malig=3    -0.23112886520089623
+    Attrib breast=right    0.03852574546642625
+    Attrib breast-quad=left_up    0.17891961670271386
+    Attrib breast-quad=left_low    -0.12310328213384517
+    Attrib breast-quad=right_up    0.04681716009468249
+    Attrib breast-quad=right_low    0.0560567644783216
+    Attrib breast-quad=central    -0.01292855361924557
+    Attrib irradiat=no    0.058630657452299624
+Sigmoid Node 15
+    Inputs    Weights
+    Threshold    0.0408489433877025
+    Attrib age=10-19    0.03231313784053401
+    Attrib age=20-29    -0.07903526932397513
+    Attrib age=30-39    -0.06087218636244334
+    Attrib age=40-49    -1.2289532518530966
+    Attrib age=50-59    0.5883744659986908
+    Attrib age=60-69    0.4970692993354147
+    Attrib age=70-79    0.06267171600900699
+    Attrib age=80-89    -0.0013128262504466873
+    Attrib age=90-99    -0.030991722712679193
+    Attrib menopause=lt40    0.1328144586706425
+    Attrib menopause=ge40    0.8763622168893999
+    Attrib menopause=premeno    -1.0045487891788405
+    Attrib tumor-size=0-4    -0.1310651682752543
+    Attrib tumor-size=5-9    -0.1954984713758599
+    Attrib tumor-size=10-14    0.23626113802960239
+    Attrib tumor-size=15-19    0.07314159986823242
+    Attrib tumor-size=20-24    -0.9876137935772941
+    Attrib tumor-size=25-29    0.028816902485831842
+    Attrib tumor-size=30-34    0.9121841381731137
+    Attrib tumor-size=35-39    -0.40360248935961185
+    Attrib tumor-size=40-44    -0.07659655972838936
+    Attrib tumor-size=45-49    -0.15025747347975882
+    Attrib tumor-size=50-54    0.19001002185866156
+    Attrib tumor-size=55-59    -0.020683221921864003
+    Attrib inv-nodes=0-2    1.2266990528050754
+    Attrib inv-nodes=3-5    -0.8353146163829676
+    Attrib inv-nodes=6-8    -0.38352925216871697
+    Attrib inv-nodes=9-11    -0.13171631528603578
+    Attrib inv-nodes=12-14    -0.13834863349261523
+    Attrib inv-nodes=15-17    0.11409790984194614
+    Attrib inv-nodes=18-20    0.001606237055748097
+    Attrib inv-nodes=21-23    -0.02157957223772077
+    Attrib inv-nodes=24-26    -0.12555429149554836
+    Attrib inv-nodes=27-29    -0.028960124882263995
+    Attrib inv-nodes=30-32    -0.0037063192365220585
+    Attrib inv-nodes=33-35    -0.016058051208684775
+    Attrib inv-nodes=36-39    0.0364733248716982
+    Attrib node-caps=no    1.5994079734829099
+    Attrib deg-malig=1    -0.024519327332204743
+    Attrib deg-malig=2    0.9775853507779636
+    Attrib deg-malig=3    -1.0356166282247616
+    Attrib breast=right    0.07110160933592363
+    Attrib breast-quad=left_up    0.984889710963631
+    Attrib breast-quad=left_low    -0.9527970537725262
+    Attrib breast-quad=right_up    -0.03990304616867777
+    Attrib breast-quad=right_low    -0.02190507759648723
+    Attrib breast-quad=central    -0.1448130876040005
+    Attrib irradiat=no    0.035003351502188
+Sigmoid Node 16
+    Inputs    Weights
+    Threshold    -0.02895017792843605
+    Attrib age=10-19    -0.023634200400033334
+    Attrib age=20-29    -0.026635500525375968
+    Attrib age=30-39    -0.02118140975539534
+    Attrib age=40-49    -0.5736600779787208
+    Attrib age=50-59    0.32259384631883103
+    Attrib age=60-69    0.2590410647099642
+    Attrib age=70-79    0.029000642015637755
+    Attrib age=80-89    -0.03913702704310689
+    Attrib age=90-99    -0.03737580115118566
+    Attrib menopause=lt40    0.033777031669497415
+    Attrib menopause=ge40    0.39110668137568777
+    Attrib menopause=premeno    -0.5130330809798648
+    Attrib tumor-size=0-4    -0.022297549277574595
+    Attrib tumor-size=5-9    -0.10739615453775828
+    Attrib tumor-size=10-14    0.16129285105058422
+    Attrib tumor-size=15-19    0.06730675001517053
+    Attrib tumor-size=20-24    -0.5085405609723548
+    Attrib tumor-size=25-29    0.011304514172306301
+    Attrib tumor-size=30-34    0.4993910247503816
+    Attrib tumor-size=35-39    -0.20800929931866358
+    Attrib tumor-size=40-44    -0.024602100920744874
+    Attrib tumor-size=45-49    0.008615089659313806
+    Attrib tumor-size=50-54    0.13688744659818372
+    Attrib tumor-size=55-59    0.006698655061288361
+    Attrib inv-nodes=0-2    0.6747920082447686
+    Attrib inv-nodes=3-5    -0.42255462753075534
+    Attrib inv-nodes=6-8    -0.16253575559224182
+    Attrib inv-nodes=9-11    -0.00479705775025893
+    Attrib inv-nodes=12-14    -0.07511692799186838
+    Attrib inv-nodes=15-17    0.017609242134919243
+    Attrib inv-nodes=18-20    -0.03788690487805851
+    Attrib inv-nodes=21-23    0.02508340931547086
+    Attrib inv-nodes=24-26    0.002094546500572075
+    Attrib inv-nodes=27-29    -0.036263870103353024
+    Attrib inv-nodes=30-32    9.248478700420865E-5
+    Attrib inv-nodes=33-35    -0.006330169608446082
+    Attrib inv-nodes=36-39    0.026956825117936636
+    Attrib node-caps=no    0.8220625452941194
+    Attrib deg-malig=1    -0.03380922823690689
+    Attrib deg-malig=2    0.5385536104300144
+    Attrib deg-malig=3    -0.5374470468154636
+    Attrib breast=right    0.04562055736290656
+    Attrib breast-quad=left_up    0.4913868873132221
+    Attrib breast-quad=left_low    -0.5016963217194018
+    Attrib breast-quad=right_up    0.001802726333540069
+    Attrib breast-quad=right_low    -0.010720967812205084
+    Attrib breast-quad=central    -0.06637849340114063
+    Attrib irradiat=no    0.008431190513842918
+Sigmoid Node 17
+    Inputs    Weights
+    Threshold    0.015828105711425233
+    Attrib age=10-19    -0.004299611124313575
+    Attrib age=20-29    -0.046861905501283746
+    Attrib age=30-39    -0.007289101267367277
+    Attrib age=40-49    0.6191662673435708
+    Attrib age=50-59    -0.2584070520537865
+    Attrib age=60-69    -0.25218501331775645
+    Attrib age=70-79    0.019060723620311828
+    Attrib age=80-89    -0.031357655440997376
+    Attrib age=90-99    0.04291696868188588
+    Attrib menopause=lt40    -0.10117530480497942
+    Attrib menopause=ge40    -0.4592663129584906
+    Attrib menopause=premeno    0.5093166241306297
+    Attrib tumor-size=0-4    0.022849325771952634
+    Attrib tumor-size=5-9    0.05751574010347293
+    Attrib tumor-size=10-14    -0.13684453500525443
+    Attrib tumor-size=15-19    -0.10652081859060203
+    Attrib tumor-size=20-24    0.47812165087496145
+    Attrib tumor-size=25-29    -0.05051445336126724
+    Attrib tumor-size=30-34    -0.4054971704352966
+    Attrib tumor-size=35-39    0.14960708739300263
+    Attrib tumor-size=40-44    0.029827042506414964
+    Attrib tumor-size=45-49    0.07605353590324233
+    Attrib tumor-size=50-54    -0.04847885836899627
+    Attrib tumor-size=55-59    0.03775549668185407
+    Attrib inv-nodes=0-2    -0.5410002890940592
+    Attrib inv-nodes=3-5    0.3625437370354607
+    Attrib inv-nodes=6-8    0.2213565066060548
+    Attrib inv-nodes=9-11    0.007551856957826102
+    Attrib inv-nodes=12-14    0.030188822791587213
+    Attrib inv-nodes=15-17    -0.01893528133885353
+    Attrib inv-nodes=18-20    0.016626884257452554
+    Attrib inv-nodes=21-23    0.02448839796319452
+    Attrib inv-nodes=24-26    0.025048602841034044
+    Attrib inv-nodes=27-29    -0.024937769564232493
+    Attrib inv-nodes=30-32    -0.02541392324741818
+    Attrib inv-nodes=33-35    -0.022835920365172582
+    Attrib inv-nodes=36-39    0.026636807783475366
+    Attrib node-caps=no    -0.7371379002400589
+    Attrib deg-malig=1    -0.04986468284796208
+    Attrib deg-malig=2    -0.45745728960102355
+    Attrib deg-malig=3    0.5192924297793903
+    Attrib breast=right    -0.008259325173479506
+    Attrib breast-quad=left_up    -0.38631371963167827
+    Attrib breast-quad=left_low    0.37968549431833887
+    Attrib breast-quad=right_up    -0.06953808674999028
+    Attrib breast-quad=right_low    -0.007518874740333812
+    Attrib breast-quad=central    0.10555197629744785
+    Attrib irradiat=no    -0.020867772290068583
+Sigmoid Node 18
+    Inputs    Weights
+    Threshold    4.414602780449373E-4
+    Attrib age=10-19    -0.039245703989620434
+    Attrib age=20-29    -0.007217238104085671
+    Attrib age=30-39    -0.065588625805807
+    Attrib age=40-49    -0.7758903576456392
+    Attrib age=50-59    0.37759876831215006
+    Attrib age=60-69    0.30027597373158366
+    Attrib age=70-79    0.00747184200258609
+    Attrib age=80-89    0.028973728711696428
+    Attrib age=90-99    -0.012430326579474703
+    Attrib menopause=lt40    0.11434123132410907
+    Attrib menopause=ge40    0.5198478016958505
+    Attrib menopause=premeno    -0.6492879770151313
+    Attrib tumor-size=0-4    -0.07665695715305211
+    Attrib tumor-size=5-9    -0.078769116989644
+    Attrib tumor-size=10-14    0.19109990895565448
+    Attrib tumor-size=15-19    0.0662088833683749
+    Attrib tumor-size=20-24    -0.5970169754446342
+    Attrib tumor-size=25-29    0.05870877941633621
+    Attrib tumor-size=30-34    0.5441568450462569
+    Attrib tumor-size=35-39    -0.26880305480589844
+    Attrib tumor-size=40-44    -0.07407184692942985
+    Attrib tumor-size=45-49    -0.10593829624855855
+    Attrib tumor-size=50-54    0.11191021059267017
+    Attrib tumor-size=55-59    0.015720289891469688
+    Attrib inv-nodes=0-2    0.7885729259800677
+    Attrib inv-nodes=3-5    -0.5166002113257614
+    Attrib inv-nodes=6-8    -0.23739463319585963
+    Attrib inv-nodes=9-11    -0.010713326243707064
+    Attrib inv-nodes=12-14    -0.11788805161009805
+    Attrib inv-nodes=15-17    0.04200211662282821
+    Attrib inv-nodes=18-20    0.028027748450961565
+    Attrib inv-nodes=21-23    -0.03487256685358538
+    Attrib inv-nodes=24-26    -0.06297856237134289
+    Attrib inv-nodes=27-29    0.04194825879312608
+    Attrib inv-nodes=30-32    0.041468836568630416
+    Attrib inv-nodes=33-35    -0.0023936879839657962
+    Attrib inv-nodes=36-39    -0.03808240711064166
+    Attrib node-caps=no    0.942965534910872
+    Attrib deg-malig=1    -2.2398408718089815E-4
+    Attrib deg-malig=2    0.6305624662531254
+    Attrib deg-malig=3    -0.648248563399978
+    Attrib breast=right    0.044955261327150865
+    Attrib breast-quad=left_up    0.57304548749475
+    Attrib breast-quad=left_low    -0.5767619947624664
+    Attrib breast-quad=right_up    0.0039454585814616095
+    Attrib breast-quad=right_low    0.045128318709386196
+    Attrib breast-quad=central    -0.04098337040139554
+    Attrib irradiat=no    0.00794653630238718
+Sigmoid Node 19
+    Inputs    Weights
+    Threshold    -0.01113859125532216
+    Attrib age=10-19    0.04426107015136717
+    Attrib age=20-29    0.036803726882646805
+    Attrib age=30-39    0.029356201281622817
+    Attrib age=40-49    0.807595505412517
+    Attrib age=50-59    -0.2905858880730484
+    Attrib age=60-69    -0.3626245907695039
+    Attrib age=70-79    0.0013815075567424546
+    Attrib age=80-89    -0.023218683889061776
+    Attrib age=90-99    0.015197225797775007
+    Attrib menopause=lt40    -0.06091343468909007
+    Attrib menopause=ge40    -0.5004437639063485
+    Attrib menopause=premeno    0.6408711819177798
+    Attrib tumor-size=0-4    0.08725044360260356
+    Attrib tumor-size=5-9    0.1223528580585106
+    Attrib tumor-size=10-14    -0.11536346218624367
+    Attrib tumor-size=15-19    -0.07343515347980747
+    Attrib tumor-size=20-24    0.6087322079705939
+    Attrib tumor-size=25-29    -0.027972876628717107
+    Attrib tumor-size=30-34    -0.6565691027712501
+    Attrib tumor-size=35-39    0.22036189457516792
+    Attrib tumor-size=40-44    0.09954289897899332
+    Attrib tumor-size=45-49    0.06902321270353519
+    Attrib tumor-size=50-54    -0.1091338492001762
+    Attrib tumor-size=55-59    0.029348608065653745
+    Attrib inv-nodes=0-2    -0.8142616863949034
+    Attrib inv-nodes=3-5    0.5016957225515245
+    Attrib inv-nodes=6-8    0.24344469060929952
+    Attrib inv-nodes=9-11    0.014238129026046226
+    Attrib inv-nodes=12-14    0.10137820108194572
+    Attrib inv-nodes=15-17    -0.11081751332741452
+    Attrib inv-nodes=18-20    -0.006056650795220761
+    Attrib inv-nodes=21-23    0.005629135459614257
+    Attrib inv-nodes=24-26    0.02229827334846769
+    Attrib inv-nodes=27-29    -0.0013820790006177433
+    Attrib inv-nodes=30-32    -0.012275023322134294
+    Attrib inv-nodes=33-35    0.040608369353237195
+    Attrib inv-nodes=36-39    -1.958029016937285E-4
+    Attrib node-caps=no    -1.077987345695053
+    Attrib deg-malig=1    0.005610608625338221
+    Attrib deg-malig=2    -0.6099925170763607
+    Attrib deg-malig=3    0.6276200130626941
+    Attrib breast=right    0.030319422118760653
+    Attrib breast-quad=left_up    -0.669559841902591
+    Attrib breast-quad=left_low    0.6139259588872602
+    Attrib breast-quad=right_up    -0.018188360075341938
+    Attrib breast-quad=right_low    -0.018841871000860325
+    Attrib breast-quad=central    0.07541443620502816
+    Attrib irradiat=no    0.08494696300878686
+Sigmoid Node 20
+    Inputs    Weights
+    Threshold    0.01827780166774359
+    Attrib age=10-19    0.030804404089380122
+    Attrib age=20-29    -0.04141413809740639
+    Attrib age=30-39    -0.04684590969882731
+    Attrib age=40-49    0.13209196043242744
+    Attrib age=50-59    -0.13161920702812074
+    Attrib age=60-69    -0.15429528095091913
+    Attrib age=70-79    -0.09178625344779026
+    Attrib age=80-89    -0.03541336478403992
+    Attrib age=90-99    -0.003168676382188443
+    Attrib menopause=lt40    -0.06180742994621318
+    Attrib menopause=ge40    -0.15149167232548796
+    Attrib menopause=premeno    0.1671832052751279
+    Attrib tumor-size=0-4    -0.0015142855412484948
+    Attrib tumor-size=5-9    -0.02327836237723274
+    Attrib tumor-size=10-14    -0.07729060691757102
+    Attrib tumor-size=15-19    -0.02655195736656832
+    Attrib tumor-size=20-24    0.15043453910355215
+    Attrib tumor-size=25-29    -0.022206570025982274
+    Attrib tumor-size=30-34    -0.2367002578564094
+    Attrib tumor-size=35-39    0.011387519914511491
+    Attrib tumor-size=40-44    -0.07052454267630273
+    Attrib tumor-size=45-49    0.001237307008651026
+    Attrib tumor-size=50-54    -0.04446499354268712
+    Attrib tumor-size=55-59    0.013616321063592035
+    Attrib inv-nodes=0-2    -0.20348621944803955
+    Attrib inv-nodes=3-5    0.06951385416639179
+    Attrib inv-nodes=6-8    -0.0060312538205806445
+    Attrib inv-nodes=9-11    -0.03688874110285719
+    Attrib inv-nodes=12-14    -0.06611544039260338
+    Attrib inv-nodes=15-17    -0.05348307365020476
+    Attrib inv-nodes=18-20    -0.03651284256997836
+    Attrib inv-nodes=21-23    -0.03687912284444084
+    Attrib inv-nodes=24-26    -0.02924086190024649
+    Attrib inv-nodes=27-29    0.04219034721478872
+    Attrib inv-nodes=30-32    0.04546647696899128
+    Attrib inv-nodes=33-35    -0.04597715253473472
+    Attrib inv-nodes=36-39    0.03292004600040237
+    Attrib node-caps=no    -0.24644769033325814
+    Attrib deg-malig=1    -0.017914003615254047
+    Attrib deg-malig=2    -0.16042669384908065
+    Attrib deg-malig=3    0.10122559148366977
+    Attrib breast=right    -0.02553436614275451
+    Attrib breast-quad=left_up    -0.21148807717070353
+    Attrib breast-quad=left_low    0.17226543610967024
+    Attrib breast-quad=right_up    -0.046266584929919925
+    Attrib breast-quad=right_low    -0.007098231585883255
+    Attrib breast-quad=central    -0.03797237379288325
+    Attrib irradiat=no    0.06334721477125234
+Sigmoid Node 21
+    Inputs    Weights
+    Threshold    -0.026381328763489628
+    Attrib age=10-19    0.004257032036917241
+    Attrib age=20-29    0.03754556464526829
+    Attrib age=30-39    -0.03405714612579869
+    Attrib age=40-49    0.5336460074223159
+    Attrib age=50-59    -0.21444925446238167
+    Attrib age=60-69    -0.2706700364586086
+    Attrib age=70-79    -0.0023479198601292616
+    Attrib age=80-89    0.002866627935908181
+    Attrib age=90-99    0.021840484771088825
+    Attrib menopause=lt40    -0.08691633693838324
+    Attrib menopause=ge40    -0.3719399564357836
+    Attrib menopause=premeno    0.420668635366757
+    Attrib tumor-size=0-4    0.039244859043344855
+    Attrib tumor-size=5-9    0.035931434836602
+    Attrib tumor-size=10-14    -0.11090555467304378
+    Attrib tumor-size=15-19    -0.055360250518811625
+    Attrib tumor-size=20-24    0.31288032126256704
+    Attrib tumor-size=25-29    -0.09263861946071417
+    Attrib tumor-size=30-34    -0.445737782617269
+    Attrib tumor-size=35-39    0.08092376479137561
+    Attrib tumor-size=40-44    0.030775768198065982
+    Attrib tumor-size=45-49    0.09047690679464195
+    Attrib tumor-size=50-54    -0.055761707041924506
+    Attrib tumor-size=55-59    -0.04596901380680862
+    Attrib inv-nodes=0-2    -0.47185650085327646
+    Attrib inv-nodes=3-5    0.3078160564059171
+    Attrib inv-nodes=6-8    0.14680410070341582
+    Attrib inv-nodes=9-11    0.05407566595737111
+    Attrib inv-nodes=12-14    -0.02484821883393439
+    Attrib inv-nodes=15-17    -0.021915671851844565
+    Attrib inv-nodes=18-20    -0.04584593288884228
+    Attrib inv-nodes=21-23    -0.021135432944892087
+    Attrib inv-nodes=24-26    -0.0027026317189097378
+    Attrib inv-nodes=27-29    0.01872285243865529
+    Attrib inv-nodes=30-32    0.04190756980210629
+    Attrib inv-nodes=33-35    0.04435520542351888
+    Attrib inv-nodes=36-39    -0.03564007847963682
+    Attrib node-caps=no    -0.6203371621935142
+    Attrib deg-malig=1    -0.0506443089038644
+    Attrib deg-malig=2    -0.31131758744119264
+    Attrib deg-malig=3    0.4012658965029065
+    Attrib breast=right    -2.471597921962396E-4
+    Attrib breast-quad=left_up    -0.4550864086530545
+    Attrib breast-quad=left_low    0.29801061944711665
+    Attrib breast-quad=right_up    -0.06141884004439427
+    Attrib breast-quad=right_low    0.029617472823324442
+    Attrib breast-quad=central    0.07381325586206613
+    Attrib irradiat=no    0.038035286216082584
+Sigmoid Node 22
+    Inputs    Weights
+    Threshold    0.07787431381572853
+    Attrib age=10-19    0.009060919429150792
+    Attrib age=20-29    -0.04776809196852188
+    Attrib age=30-39    -0.00866835392230432
+    Attrib age=40-49    -0.8101385954482386
+    Attrib age=50-59    0.44325292948456213
+    Attrib age=60-69    0.34183260072674354
+    Attrib age=70-79    0.04754382579199597
+    Attrib age=80-89    0.009931144427445283
+    Attrib age=90-99    0.015703965335924622
+    Attrib menopause=lt40    0.10613852443396539
+    Attrib menopause=ge40    0.5642752221839618
+    Attrib menopause=premeno    -0.6421325166080878
+    Attrib tumor-size=0-4    -0.023411032073981035
+    Attrib tumor-size=5-9    -0.1421930656558532
+    Attrib tumor-size=10-14    0.20187380559269835
+    Attrib tumor-size=15-19    0.0589361740315753
+    Attrib tumor-size=20-24    -0.6670647034344325
+    Attrib tumor-size=25-29    0.051091260733404566
+    Attrib tumor-size=30-34    0.5519125204807548
+    Attrib tumor-size=35-39    -0.23108197737441047
+    Attrib tumor-size=40-44    -0.023674523081931707
+    Attrib tumor-size=45-49    -0.054691762977250744
+    Attrib tumor-size=50-54    0.11805694574249143
+    Attrib tumor-size=55-59    0.01195768211596114
+    Attrib inv-nodes=0-2    0.8260632079636081
+    Attrib inv-nodes=3-5    -0.5156429278671795
+    Attrib inv-nodes=6-8    -0.24315599451505296
+    Attrib inv-nodes=9-11    -0.08338168514711845
+    Attrib inv-nodes=12-14    -0.11984956318192393
+    Attrib inv-nodes=15-17    0.020125012128199376
+    Attrib inv-nodes=18-20    0.011832695340576772
+    Attrib inv-nodes=21-23    0.005490361504376276
+    Attrib inv-nodes=24-26    -0.024665080122560485
+    Attrib inv-nodes=27-29    0.014907606024695957
+    Attrib inv-nodes=30-32    0.02293098866866644
+    Attrib inv-nodes=33-35    -0.022752624444169624
+    Attrib inv-nodes=36-39    -0.03767041204395254
+    Attrib node-caps=no    1.0071115339060361
+    Attrib deg-malig=1    -0.0025972904407885787
+    Attrib deg-malig=2    0.6392292257982738
+    Attrib deg-malig=3    -0.6776377934732697
+    Attrib breast=right    0.07576425922029945
+    Attrib breast-quad=left_up    0.6512709473583783
+    Attrib breast-quad=left_low    -0.5763845582215567
+    Attrib breast-quad=right_up    -0.0018906108800299064
+    Attrib breast-quad=right_low    -0.016147733921966997
+    Attrib breast-quad=central    -0.1359767439999007
+    Attrib irradiat=no    0.09132472567363885
+Sigmoid Node 23
+    Inputs    Weights
+    Threshold    0.01940586360017163
+    Attrib age=10-19    -0.024202689657636736
+    Attrib age=20-29    -0.05432650467067766
+    Attrib age=30-39    -0.031226920831850666
+    Attrib age=40-49    -0.8639106548412011
+    Attrib age=50-59    0.4583935203841744
+    Attrib age=60-69    0.36741378803495944
+    Attrib age=70-79    -0.0182187074100925
+    Attrib age=80-89    -0.027180009242096615
+    Attrib age=90-99    -0.027425321176666753
+    Attrib menopause=lt40    0.08750111408324918
+    Attrib menopause=ge40    0.6367610346374551
+    Attrib menopause=premeno    -0.6719931435206767
+    Attrib tumor-size=0-4    -0.059990499205033354
+    Attrib tumor-size=5-9    -0.1053757501815092
+    Attrib tumor-size=10-14    0.17568896424854877
+    Attrib tumor-size=15-19    0.10419281077184019
+    Attrib tumor-size=20-24    -0.6832941504369464
+    Attrib tumor-size=25-29    0.0509296971705543
+    Attrib tumor-size=30-34    0.5994562667568926
+    Attrib tumor-size=35-39    -0.24277542840021388
+    Attrib tumor-size=40-44    -0.06984903480414022
+    Attrib tumor-size=45-49    -0.04324007381795828
+    Attrib tumor-size=50-54    0.08293805679161742
+    Attrib tumor-size=55-59    0.038913531715354555
+    Attrib inv-nodes=0-2    0.9095562100808571
+    Attrib inv-nodes=3-5    -0.5535346945428855
+    Attrib inv-nodes=6-8    -0.3062723847534823
+    Attrib inv-nodes=9-11    -0.08563554526434289
+    Attrib inv-nodes=12-14    -0.08725698716627281
+    Attrib inv-nodes=15-17    0.03853181319773265
+    Attrib inv-nodes=18-20    0.04857494525901544
+    Attrib inv-nodes=21-23    0.010104665196134191
+    Attrib inv-nodes=24-26    -0.09493294039023142
+    Attrib inv-nodes=27-29    -0.013499804679935036
+    Attrib inv-nodes=30-32    0.043978919098604116
+    Attrib inv-nodes=33-35    -0.0031525495151940724
+    Attrib inv-nodes=36-39    0.009513690073764722
+    Attrib node-caps=no    1.0724547827342554
+    Attrib deg-malig=1    0.029024742099544035
+    Attrib deg-malig=2    0.7324291947221198
+    Attrib deg-malig=3    -0.6811494900181793
+    Attrib breast=right    0.06184479708352665
+    Attrib breast-quad=left_up    0.6936799971044567
+    Attrib breast-quad=left_low    -0.6330489627279544
+    Attrib breast-quad=right_up    -0.005733326593775961
+    Attrib breast-quad=right_low    0.002003859268798146
+    Attrib breast-quad=central    -0.09765794330431488
+    Attrib irradiat=no    0.04522559189786979
+Sigmoid Node 24
+    Inputs    Weights
+    Threshold    -0.008297322359378316
+    Attrib age=10-19    -0.029777730087306345
+    Attrib age=20-29    -0.041841625942973915
+    Attrib age=30-39    -0.056338898995709645
+    Attrib age=40-49    -1.030289832674663
+    Attrib age=50-59    0.48538807690944596
+    Attrib age=60-69    0.38855699413472905
+    Attrib age=70-79    5.233606956931115E-4
+    Attrib age=80-89    0.0338426756033174
+    Attrib age=90-99    0.013350267795627674
+    Attrib menopause=lt40    0.055901204602486716
+    Attrib menopause=ge40    0.7239779027466842
+    Attrib menopause=premeno    -0.7883614118838452
+    Attrib tumor-size=0-4    -0.06297002721623134
+    Attrib tumor-size=5-9    -0.12168696322932353
+    Attrib tumor-size=10-14    0.19947207437179224
+    Attrib tumor-size=15-19    0.10066543919489995
+    Attrib tumor-size=20-24    -0.778150366630742
+    Attrib tumor-size=25-29    0.061850045316784105
+    Attrib tumor-size=30-34    0.742104304283592
+    Attrib tumor-size=35-39    -0.3291187632886624
+    Attrib tumor-size=40-44    -0.04885278832169392
+    Attrib tumor-size=45-49    -0.11949054580151426
+    Attrib tumor-size=50-54    0.08291206003088362
+    Attrib tumor-size=55-59    0.044759318165903894
+    Attrib inv-nodes=0-2    1.0242367336117395
+    Attrib inv-nodes=3-5    -0.6502718099052451
+    Attrib inv-nodes=6-8    -0.27973887123794067
+    Attrib inv-nodes=9-11    -0.04464761763266827
+    Attrib inv-nodes=12-14    -0.10993480752067465
+    Attrib inv-nodes=15-17    0.006104387501390415
+    Attrib inv-nodes=18-20    0.0202317285412167
+    Attrib inv-nodes=21-23    -0.018427658531405634
+    Attrib inv-nodes=24-26    -0.1031452446263631
+    Attrib inv-nodes=27-29    0.006866635471764818
+    Attrib inv-nodes=30-32    0.008955365040402653
+    Attrib inv-nodes=33-35    0.0241496135556475
+    Attrib inv-nodes=36-39    -0.032245680738134316
+    Attrib node-caps=no    1.27574051603393
+    Attrib deg-malig=1    0.015060715879784593
+    Attrib deg-malig=2    0.8119619921951653
+    Attrib deg-malig=3    -0.7978402592000235
+    Attrib breast=right    0.05029308763887089
+    Attrib breast-quad=left_up    0.8124372486121301
+    Attrib breast-quad=left_low    -0.7647954462629816
+    Attrib breast-quad=right_up    -0.003896174597689158
+    Attrib breast-quad=right_low    -0.01982774485470368
+    Attrib breast-quad=central    -0.15435696448947875
+    Attrib irradiat=no    0.04839339284712455
+Sigmoid Node 25
+    Inputs    Weights
+    Threshold    -0.04785641481813424
+    Attrib age=10-19    0.004368836561314149
+    Attrib age=20-29    0.021095511101148427
+    Attrib age=30-39    0.012367837010410627
+    Attrib age=40-49    -0.37477548724627036
+    Attrib age=50-59    0.20050690986881922
+    Attrib age=60-69    0.13721170352909073
+    Attrib age=70-79    0.0674743731497942
+    Attrib age=80-89    0.037168346577260536
+    Attrib age=90-99    0.04637101387643129
+    Attrib menopause=lt40    0.0763537602831945
+    Attrib menopause=ge40    0.26318531583472504
+    Attrib menopause=premeno    -0.3063465753879727
+    Attrib tumor-size=0-4    0.02943876392724476
+    Attrib tumor-size=5-9    -0.031633431015116
+    Attrib tumor-size=10-14    0.13820964880485864
+    Attrib tumor-size=15-19    0.03553810000859054
+    Attrib tumor-size=20-24    -0.26094845538057004
+    Attrib tumor-size=25-29    0.032482420841837945
+    Attrib tumor-size=30-34    0.3106110893384498
+    Attrib tumor-size=35-39    -0.1199393988880292
+    Attrib tumor-size=40-44    0.006100203016070027
+    Attrib tumor-size=45-49    0.057151518918214454
+    Attrib tumor-size=50-54    0.09347594753195594
+    Attrib tumor-size=55-59    -0.03244741000041153
+    Attrib inv-nodes=0-2    0.44606517377601246
+    Attrib inv-nodes=3-5    -0.23587795145592372
+    Attrib inv-nodes=6-8    -0.10381062555411667
+    Attrib inv-nodes=9-11    0.003778922060893001
+    Attrib inv-nodes=12-14    -0.03432120581392238
+    Attrib inv-nodes=15-17    0.010250633494588452
+    Attrib inv-nodes=18-20    -0.019054027737818936
+    Attrib inv-nodes=21-23    0.04983206289097984
+    Attrib inv-nodes=24-26    0.04802726944540355
+    Attrib inv-nodes=27-29    0.01830469433658659
+    Attrib inv-nodes=30-32    0.04152149540913104
+    Attrib inv-nodes=33-35    -0.015146419699060054
+    Attrib inv-nodes=36-39    -0.0169666406833084
+    Attrib node-caps=no    0.47179003806713526
+    Attrib deg-malig=1    0.027617012698498606
+    Attrib deg-malig=2    0.34718099200762687
+    Attrib deg-malig=3    -0.3347133390773842
+    Attrib breast=right    0.0121041629383643
+    Attrib breast-quad=left_up    0.28036564667205444
+    Attrib breast-quad=left_low    -0.2468820761626441
+    Attrib breast-quad=right_up    0.018768537991523643
+    Attrib breast-quad=right_low    0.027543118092599718
+    Attrib breast-quad=central    -0.01639256430004424
+    Attrib irradiat=no    0.036136937485134434
+Sigmoid Node 26
+    Inputs    Weights
+    Threshold    -0.04463177970848991
+    Attrib age=10-19    0.01404696726957158
+    Attrib age=20-29    0.04577100077184961
+    Attrib age=30-39    0.006724299372647554
+    Attrib age=40-49    -0.2583479546675752
+    Attrib age=50-59    0.16657892369529723
+    Attrib age=60-69    0.1167646592038554
+    Attrib age=70-79    0.09250793291859546
+    Attrib age=80-89    0.016852272754709685
+    Attrib age=90-99    -0.04056707097921933
+    Attrib menopause=lt40    0.041177371285635825
+    Attrib menopause=ge40    0.18526336878942243
+    Attrib menopause=premeno    -0.2556910616737826
+    Attrib tumor-size=0-4    0.029989298567282288
+    Attrib tumor-size=5-9    -0.02009602602428392
+    Attrib tumor-size=10-14    0.13872451203547523
+    Attrib tumor-size=15-19    0.07161382566624976
+    Attrib tumor-size=20-24    -0.1954691169679912
+    Attrib tumor-size=25-29    0.10936738111861771
+    Attrib tumor-size=30-34    0.18862839212868296
+    Attrib tumor-size=35-39    -0.04688039778984292
+    Attrib tumor-size=40-44    -5.603262035078538E-4
+    Attrib tumor-size=45-49    0.04230085765860751
+    Attrib tumor-size=50-54    0.08488339025211873
+    Attrib tumor-size=55-59    -0.02715805103369433
+    Attrib inv-nodes=0-2    0.2487695617447217
+    Attrib inv-nodes=3-5    -0.16602875611400458
+    Attrib inv-nodes=6-8    -0.002696943454867657
+    Attrib inv-nodes=9-11    0.020015095244000334
+    Attrib inv-nodes=12-14    -6.380359966674377E-4
+    Attrib inv-nodes=15-17    0.06629375506118323
+    Attrib inv-nodes=18-20    -0.0404915798155378
+    Attrib inv-nodes=21-23    -0.027975214626660416
+    Attrib inv-nodes=24-26    0.06104259109660387
+    Attrib inv-nodes=27-29    -0.006798202462340475
+    Attrib inv-nodes=30-32    -0.033116089810944646
+    Attrib inv-nodes=33-35    0.028500696315102714
+    Attrib inv-nodes=36-39    0.007469300081109208
+    Attrib node-caps=no    0.32164235363249033
+    Attrib deg-malig=1    0.00972238014309964
+    Attrib deg-malig=2    0.22002526001197065
+    Attrib deg-malig=3    -0.22027555740270413
+    Attrib breast=right    0.060573986662631495
+    Attrib breast-quad=left_up    0.20633480842236923
+    Attrib breast-quad=left_low    -0.18992682519953902
+    Attrib breast-quad=right_up    0.063312583357082
+    Attrib breast-quad=right_low    0.035325489542211715
+    Attrib breast-quad=central    0.017509428683666856
+    Attrib irradiat=no    0.006925693837291911
+Class cluster1
+    Input
+    Node 0
+Class cluster2
+    Input
+    Node 1
+
+
+Time taken to build model: 4.75 seconds
+
+Time taken to test model on training data: 0.01 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances         286              100      %
+Incorrectly Classified Instances         0                0      %
+Kappa statistic                          1     
+Mean absolute error                      0.0015
+Root mean squared error                  0.0044
+Relative absolute error                  0.4448 %
+Root relative squared error              1.0705 %
+Total Number of Instances              286     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 1.000    0.000    1.000      1.000    1.000      1.000    1.000     1.000     cluster1
+                 1.000    0.000    1.000      1.000    1.000      1.000    1.000     1.000     cluster2
+Weighted Avg.    1.000    0.000    1.000      1.000    1.000      1.000    1.000     1.000     
+
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 226   0 |   a = cluster1
+   0  60 |   b = cluster2
+
+Time taken to perform cross-validation: 45.63 seconds
+
+
+=== Stratified cross-validation ===
+
+Correctly Classified Instances         280               97.9021 %
+Incorrectly Classified Instances         6                2.0979 %
+Kappa statistic                          0.9367
+Mean absolute error                      0.0246
+Root mean squared error                  0.1372
+Relative absolute error                  7.3913 %
+Root relative squared error             33.6923 %
+Total Number of Instances              286     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.987    0.050    0.987      0.987    0.987      0.937    0.999     1.000     cluster1
+                 0.950    0.013    0.950      0.950    0.950      0.937    0.999     0.995     cluster2
+Weighted Avg.    0.979    0.042    0.979      0.979    0.979      0.937    0.999     0.999     
+
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 223   3 |   a = cluster1
+   3  57 |   b = cluster2
+

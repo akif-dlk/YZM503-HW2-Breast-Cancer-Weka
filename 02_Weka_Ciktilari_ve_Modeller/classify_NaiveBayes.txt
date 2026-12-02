@@ -1,0 +1,148 @@
+
+=== Classifier model (full training set) ===
+
+Naive Bayes Classifier
+
+                  Class
+Attribute      cluster1 cluster2
+                 (0.79)   (0.21)
+=================================
+age
+  10-19              1.0      1.0
+  20-29              2.0      1.0
+  30-39             26.0     12.0
+  40-49             55.0     37.0
+  50-59             89.0      9.0
+  60-69             53.0      6.0
+  70-79              7.0      1.0
+  80-89              1.0      1.0
+  90-99              1.0      1.0
+  [total]          235.0     69.0
+
+menopause
+  lt40               8.0      1.0
+  ge40             118.0     13.0
+  premeno          103.0     49.0
+  [total]          229.0     63.0
+
+tumor-size
+  0-4                8.0      2.0
+  5-9                4.0      2.0
+  10-14             29.0      1.0
+  15-19             27.0      5.0
+  20-24             31.0     21.0
+  25-29             47.0      9.0
+  30-34             52.0     10.0
+  35-39             10.0     11.0
+  40-44             17.0      7.0
+  45-49              3.0      2.0
+  50-54              9.0      1.0
+  55-59              1.0      1.0
+  [total]          238.0     72.0
+
+inv-nodes
+  0-2              194.0     21.0
+  3-5               16.0     22.0
+  6-8               10.0      9.0
+  9-11               7.0      5.0
+  12-14              1.0      4.0
+  15-17              4.0      4.0
+  18-20              1.0      1.0
+  21-23              1.0      1.0
+  24-26              1.0      2.0
+  27-29              1.0      1.0
+  30-32              1.0      1.0
+  33-35              1.0      1.0
+  36-39              1.0      1.0
+  [total]          239.0     73.0
+
+node-caps
+  yes               21.0     37.0
+  no               199.0     25.0
+  [total]          220.0     62.0
+
+deg-malig
+  1                 65.0      8.0
+  2                114.0     18.0
+  3                 50.0     37.0
+  [total]          229.0     63.0
+
+breast
+  left             119.0     35.0
+  right            109.0     27.0
+  [total]          228.0     62.0
+
+breast-quad
+  left_up           89.0     10.0
+  left_low          77.0     35.0
+  right_up          25.0     10.0
+  right_low         21.0      5.0
+  central           18.0      5.0
+  [total]          230.0     65.0
+
+irradiat
+  yes               43.0     27.0
+  no               185.0     35.0
+  [total]          228.0     62.0
+
+
+
+Time taken to build model: 0.1 seconds
+
+Time taken to test model on training data: 0.01 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances         265               92.6573 %
+Incorrectly Classified Instances        21                7.3427 %
+Kappa statistic                          0.7656
+Mean absolute error                      0.1157
+Root mean squared error                  0.236 
+Relative absolute error                 34.7749 %
+Root relative squared error             57.9649 %
+Total Number of Instances              286     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.973    0.250    0.936      0.973    0.954      0.770    0.970     0.992     cluster1
+                 0.750    0.027    0.882      0.750    0.811      0.770    0.970     0.913     cluster2
+Weighted Avg.    0.927    0.203    0.925      0.927    0.924      0.770    0.970     0.975     
+
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 220   6 |   a = cluster1
+  15  45 |   b = cluster2
+
+Time taken to perform cross-validation: 0.02 seconds
+
+
+=== Stratified cross-validation ===
+
+Correctly Classified Instances         260               90.9091 %
+Incorrectly Classified Instances        26                9.0909 %
+Kappa statistic                          0.7041
+Mean absolute error                      0.1304
+Root mean squared error                  0.2591
+Relative absolute error                 39.1681 %
+Root relative squared error             63.641  %
+Total Number of Instances              286     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.969    0.317    0.920      0.969    0.944      0.711    0.952     0.987     cluster1
+                 0.683    0.031    0.854      0.683    0.759      0.711    0.952     0.873     cluster2
+Weighted Avg.    0.909    0.257    0.906      0.909    0.905      0.711    0.952     0.963     
+
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 219   7 |   a = cluster1
+  19  41 |   b = cluster2
+
